@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gamepad-tester-tool.vercel.app/sitemap.xml
+Sitemap: https://gamepad-tester-tool-nine.vercel.app/sitemap.xml
 
 
